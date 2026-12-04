@@ -28,7 +28,9 @@
   "keep_vars": true,
   "vars": {
     "NUXT_CF_ACCOUNT_ID": "de011be818652cd288a0b1d934502de3",
-    "NUXT_PUBLIC_HOME_URL": ""
+    "NUXT_PUBLIC_HOME_URL": "",
+    // 302 so retargeted links (printed QR codes) reach everyone and every click is counted; 301 is cached by browsers.
+    "NUXT_REDIRECT_STATUS_CODE": "302"
   },
   "upload_source_maps": true,
   "observability": {
